@@ -1,0 +1,180 @@
+{
+  "customers": [
+    {
+      "id": "1",
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "dateOfBirth": "1985-04-12",
+      "maritalStatus": "Married",
+      "secureId": "SEC-ALJ-001",
+      "addresses": [
+        { "id": "a1", "type": "Home", "street": "123 Maple St", "city": "Springfield", "state": "IL", "zipCode": "62701" }
+      ],
+      "phones": [
+        { "id": "p1", "type": "Mobile", "number": "555-123-0001", "isPrimary": true }
+      ],
+      "emails": [
+        { "id": "e1", "type": "Personal", "address": "alice@example.com", "isPrimary": true }
+      ]
+    },
+    {
+      "id": "2",
+      "firstName": "Bob",
+      "lastName": "Smith",
+      "dateOfBirth": "1990-09-21",
+      "maritalStatus": "Single",
+      "secureId": "SEC-BSM-002",
+      "addresses": [
+        { "id": "a2", "type": "Home", "street": "456 Oak Ave", "city": "Dayton", "state": "OH", "zipCode": "45402" }
+      ],
+      "phones": [
+        { "id": "p2", "type": "Home", "number": "555-234-0002", "isPrimary": true },
+        { "id": "p3", "type": "Work", "number": "555-999-1020", "isPrimary": false }
+      ],
+      "emails": [
+        { "id": "e2", "type": "Work", "address": "bob.smith@work.com", "isPrimary": true }
+      ]
+    },
+    {
+      "id": "3",
+      "firstName": "Carol",
+      "lastName": "Davis",
+      "dateOfBirth": "1978-01-05",
+      "maritalStatus": "Married",
+      "secureId": "SEC-CDA-003",
+      "addresses": [
+        { "id": "a3", "type": "Business", "street": "789 Pine Rd", "city": "Austin", "state": "TX", "zipCode": "73301" }
+      ],
+      "phones": [
+        { "id": "p4", "type": "Mobile", "number": "555-345-0003", "isPrimary": true }
+      ],
+      "emails": [
+        { "id": "e3", "type": "Personal", "address": "carol@example.org", "isPrimary": true },
+        { "id": "e4", "type": "Work", "address": "carol@company.com", "isPrimary": false }
+      ]
+    },
+    {
+      "id": "4",
+      "firstName": "David",
+      "lastName": "Lee",
+      "dateOfBirth": "1982-12-30",
+      "maritalStatus": "Divorced",
+      "secureId": "SEC-DLE-004",
+      "addresses": [
+        { "id": "a4", "type": "Mailing", "street": "12 River St", "city": "Portland", "state": "OR", "zipCode": "97201" }
+      ],
+      "phones": [
+        { "id": "p5", "type": "Work", "number": "555-456-0004", "isPrimary": false },
+        { "id": "p6", "type": "Mobile", "number": "555-456-1111", "isPrimary": true }
+      ],
+      "emails": [
+        { "id": "e5", "type": "Work", "address": "dlee@workmail.com", "isPrimary": true }
+      ]
+    },
+    {
+      "id": "5",
+      "firstName": "Eva",
+      "lastName": "Martinez",
+      "dateOfBirth": "1995-03-18",
+      "maritalStatus": "Single",
+      "secureId": "SEC-EMA-005",
+      "addresses": [
+        { "id": "a5", "type": "Home", "street": "89 Sunset Blvd", "city": "Los Angeles", "state": "CA", "zipCode": "90001" }
+      ],
+      "phones": [
+        { "id": "p7", "type": "Mobile", "number": "555-567-0005", "isPrimary": true }
+      ],
+      "emails": [
+        { "id": "e6", "type": "Personal", "address": "eva.m@example.com", "isPrimary": true }
+      ]
+    },
+    {
+      "id": "6",
+      "firstName": "Frank",
+      "lastName": "Nguyen",
+      "dateOfBirth": "1988-07-11",
+      "maritalStatus": "Married",
+      "secureId": "SEC-FNG-006",
+      "addresses": [
+        { "id": "a6", "type": "Business", "street": "300 Tech Park", "city": "San Jose", "state": "CA", "zipCode": "95112" }
+      ],
+      "phones": [
+        { "id": "p8", "type": "Mobile", "number": "555-678-0006", "isPrimary": true }
+      ],
+      "emails": [
+        { "id": "e7", "type": "Work", "address": "frank@corp.com", "isPrimary": true }
+      ]
+    },
+    {
+      "id": "7",
+      "firstName": "Grace",
+      "lastName": "O'Neil",
+      "dateOfBirth": "1975-10-02",
+      "maritalStatus": "Widowed",
+      "secureId": "SEC-GON-007",
+      "addresses": [
+        { "id": "a7", "type": "Home", "street": "77 Meadow Ln", "city": "Boulder", "state": "CO", "zipCode": "80301" }
+      ],
+      "phones": [
+        { "id": "p9", "type": "Home", "number": "555-789-0007", "isPrimary": true }
+      ],
+      "emails": [
+        { "id": "e8", "type": "Personal", "address": "grace@example.net", "isPrimary": true }
+      ]
+    },
+    {
+      "id": "8",
+      "firstName": "Henry",
+      "lastName": "Patel",
+      "dateOfBirth": "1992-02-25",
+      "maritalStatus": "Single",
+      "secureId": "SEC-HPA-008",
+      "addresses": [
+        { "id": "a8", "type": "Mailing", "street": "200 Lakeview Dr", "city": "Madison", "state": "WI", "zipCode": "53703" }
+      ],
+      "phones": [
+        { "id": "p10", "type": "Mobile", "number": "555-890-0008", "isPrimary": true }
+      ],
+      "emails": [
+        { "id": "e9", "type": "Work", "address": "henry.p@workco.com", "isPrimary": true }
+      ]
+    },
+    {
+      "id": "9",
+      "firstName": "Isla",
+      "lastName": "Quinn",
+      "dateOfBirth": "1980-06-08",
+      "maritalStatus": "Married",
+      "secureId": "SEC-IQU-009",
+      "addresses": [
+        { "id": "a9", "type": "Home", "street": "15 Bay St", "city": "Tampa", "state": "FL", "zipCode": "33602" }
+      ],
+      "phones": [
+        { "id": "p11", "type": "Work", "number": "555-901-0009", "isPrimary": false },
+        { "id": "p12", "type": "Mobile", "number": "555-901-1111", "isPrimary": true }
+      ],
+      "emails": [
+        { "id": "e10", "type": "Personal", "address": "islaq@example.com", "isPrimary": true }
+      ]
+    },
+    {
+      "id": "10",
+      "firstName": "Jack",
+      "lastName": "Reed",
+      "dateOfBirth": "1972-11-19",
+      "maritalStatus": "Divorced",
+      "secureId": "SEC-JRE-010",
+      "addresses": [
+        { "id": "a10", "type": "Business", "street": "900 Industrial Way", "city": "Detroit", "state": "MI", "zipCode": "48201" }
+      ],
+      "phones": [
+        { "id": "p13", "type": "Mobile", "number": "555-012-0010", "isPrimary": true }
+      ],
+      "emails": [
+        { "id": "e11", "type": "Work", "address": "jack.reed@factory.com", "isPrimary": true }
+      ]
+    }
+  ]
+}
+
+

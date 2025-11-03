@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Customer Search",
+    "slug": "cars24mob-customer-search",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "assetBundlePatterns": ["**/*"]
+  }
+}
+
+
